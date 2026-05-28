@@ -1,0 +1,9 @@
+﻿/.vs
+*.user
+**/bin/
+**/obj/
+**/lib/
+**/Properties/PublishProfiles
+/publish
+/lib
+/packages
